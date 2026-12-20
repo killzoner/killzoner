@@ -16,9 +16,10 @@ Current interests: async rust, query engines, observability, distributed systems
 <sup>Contributions to archived or inactive repositories for 2 years are hidden.</sup>
 
 - [apache/datafusion-ballista](https://github.com/apache/datafusion-ballista) ⭐2.2k · 12 PRs (2026)
-- [taiki-e/install-action](https://github.com/taiki-e/install-action) ⭐566 · 1 PR (2026)
+- [wmbusmeters/wmbusmeters](https://github.com/wmbusmeters/wmbusmeters) ⭐1.4k · 2 PRs (2026)
+- [taiki-e/install-action](https://github.com/taiki-e/install-action) ⭐567 · 1 PR (2026)
 - [jamjamjon/usls](https://github.com/jamjamjon/usls) ⭐455 · 1 PR (2026)
-- [ccostes/rtl-sdr-rs](https://github.com/ccostes/rtl-sdr-rs) ⭐171 · 1 PR (2026)
+- [ccostes/rtl-sdr-rs](https://github.com/ccostes/rtl-sdr-rs) ⭐171 · 2 PRs (2026)
 - [gdesmott/system-deps](https://github.com/gdesmott/system-deps) ⭐123 · 1 PR (2026)
 - [ClickHouse/terraform-provider-clickhousedbops](https://github.com/ClickHouse/terraform-provider-clickhousedbops) ⭐37 · 1 PR (2026)
 - [tomtom215/quack-rs](https://github.com/tomtom215/quack-rs) ⭐34 · 1 PR (2026)
